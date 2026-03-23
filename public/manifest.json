@@ -1,0 +1,16 @@
+{
+  "name": "Signal Forge — Opportunity Radar",
+  "short_name": "Signal Forge",
+  "description": "Surfaces deals, trends, and signals before mainstream detection. Part of the Sentinel suite by Island Development Crew.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0a0a0f",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
