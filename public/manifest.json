@@ -1,16 +1,10 @@
 {
-  "name": "Signal Forge — Opportunity Radar",
+  "name": "Signal Forge",
   "short_name": "Signal Forge",
-  "description": "Surfaces deals, trends, and signals before mainstream detection. Part of the Sentinel suite by Island Development Crew.",
+  "description": "Merged into AgentPact \u2014 the feed layer. Live at agent-edge-vault-site.vercel.app.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a0a0f",
-  "theme_color": "#0a0a0f",
-  "icons": [
-    {
-      "src": "/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    }
-  ]
+  "background_color": "#0C151D",
+  "theme_color": "#3FB8AF",
+  "icons": []
 }
